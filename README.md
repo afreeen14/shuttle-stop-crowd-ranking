@@ -1,18 +1,18 @@
 # Shuttle Stop Crowding Ranking- Merge Sort
 
-## Chosen Problem
+## Problem Description
 
 Campus shuttle stops are ranked based on the number of people waiting at each stop to determine where an extra shuttle bus is needed the most.
 
-## Chosen Algorithm
+## Algorithm Selection
 
-Merge Sort seemed suitable as it sorts data efficiently by dividing it into smaller lists and merging them in order. The shuttle stops can be sorted in descending order according to their crowd counts.
+Merge Sort seemed suitable as it sorts data efficiently by dividing it into smaller lists and merging them in order. It has a time complexity of O(n log n). The shuttle stops can be sorted in descending order according to their crowd counts, placing the busiest shuttle stop first.
 
 **Assumptions and Preconditions**
 
 Merge Sort does not require the input data to be sorted beforehand. However the following conditions must be met:
 
-- **Shuttle stop names:** Each stop must have name. The applications checks for empty names.
+- **Shuttle stop names:** Each stop must have name. The application checks for empty names.
 - **Crowd counts:** Each count should be a non-negative integer. The application rejects negative, decimal and non-numeric values.
 - **Input size:** At least one shuttle stop must be entered. The application checks that the list is not empty.
 
@@ -30,13 +30,13 @@ Yellow: Stops being compared
 
 Green: Stops in their final sorted positions
 
-The final result recommends the shuttle stop with the largest crowd.
+The final result recommends the shuttle stop with the largest crowd. If all crowd counts are zero, the application indicates that no extra shuttle is needed.
 
 ## Demo video/gif/screenshot of test
 
 **Merge Sort Demonstration**
 
-The following screenshots show how Merge Sorts divides, compares and merges shuttle stops to rank them from the highest to lowest crowd count.
+The following screenshots show how Merge Sort divides, compares and merges shuttle stops to rank them from the highest to lowest crowd count.
 
 ![Merge Sort Visualization.png](Shuttle%20Stop%20Crowding%20Ranking-%20Merge%20Sort/Merge_Sort_Visualization.png)
 
@@ -109,7 +109,6 @@ Only relevant information such as shuttle stop names, crowd counts, comparisons 
 
 The user enters shuttle stop names and crowd counts through the Gradio interface. The input is validated and stored as a list of tuples containing the stop name and crowd count. Merge Sort processes the list and the interface displays the sorting steps, final ranking and the recommended shuttle stop.
 
-(You can add a flowchart and write the four pillars of computational thinking briefly in bullets)
 
 ### **Flowchart**
 
@@ -120,7 +119,7 @@ flowchart TD
   C -- No --> D[Show error message]
   D --> B
   C -- Yes --> E[Split the list into smaller lists]
-  E --> F{One item per lists?}
+  E --> F{One item per list?}
   F -- No --> E
   F -- Yes --> G[Compare crowd counts]
   G --> H[Merge from largest to smallest]
@@ -142,16 +141,18 @@ flowchart TD
 
 **How to run the Application**
 
-1. Download the files from the Github repository
+1. Download the files from the GitHub repository
 2. Install the required packages using: `pip install -r requirements.txt`
 3. Run the python application using:`python app.py`
 4. Open the local URL displayed in the console.
 5. Enter the shuttle stop names and crowd counts.
-6. Click Run Shuttle Stops
+6. Click Rank Shuttle Stops
 7. Use Previous and Next buttons to explore the sorting process.
 8. View the final ranking and shuttle recommendation.
 
 ## Render Link
+
+(to be added after deployment)
 
 ## Author & AI Acknowledgment
 
