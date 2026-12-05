@@ -69,7 +69,7 @@ The table below summarizes the testing results.
 
 **Testing screenshots**
 
-The following show selected test cases to demonstrate that the application correctly handles normal inouts, edge cases and invalid inputs:
+The following show selected test cases to demonstrate that the application correctly handles normal inputs, edge cases and invalid inputs:
 
 **Test 4:** Equal Crowd Counts
 
